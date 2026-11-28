@@ -131,7 +131,7 @@ if (Get-UserApproval "Test network connectivity & RDP port reachability to a rem
                 Log-Msg "  [FAIL] TCP Port $TargetPort on $TargetHost timed out (closed or firewall blocked)." "ERROR"
             }
         } catch {
-            Log-Msg "  [FAIL] Connection error to $TargetHost: $($_.Exception.Message)" "ERROR"
+            Log-Msg "  [FAIL] Connection error to $($TargetHost): $($_.Exception.Message)" "ERROR"
         }
     }
 }

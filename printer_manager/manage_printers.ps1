@@ -680,10 +680,10 @@ while ($true) {
                         $CustomRpcReachable = Test-FastTcpPort $TargetHost [int]$prop 2500
                         if ($CustomRpcReachable) {
                             Write-Host "  -> [OK] Static RPC Port $prop is OPEN and reachable." -ForegroundColor Green
-                            $ReportLines.Add("  [PASS] Static RPC Port $prop: Open") | Out-Null
+                            $ReportLines.Add("  [PASS] Static RPC Port $($prop): Open") | Out-Null
                         } else {
                             Write-Host "  -> [FAIL] Static RPC Port $prop is NOT reachable." -ForegroundColor Red
-                            $ReportLines.Add("  [FAIL] Static RPC Port $prop: Unreachable") | Out-Null
+                            $ReportLines.Add("  [FAIL] Static RPC Port $($prop): Unreachable") | Out-Null
                         }
                     }
                 }

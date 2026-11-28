@@ -24,7 +24,11 @@ while ($true) {
     Clear-Host
     $IsAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
     $AdminBadge = if ($IsAdmin) { "Elevated / Administrator" } else { "Standard User (Elevation Recommended)" }
-    $OSCaption = (Get-WmiObject -Class Win32_OperatingSystem -ErrorAction SilentlyContinue).Caption
+    $OSCaption = if (Get-Command Get-CimInstance -ErrorAction SilentlyContinue) {
+        (Get-CimInstance -ClassName Win32_OperatingSystem -ErrorAction SilentlyContinue).Caption
+    } else {
+        (Get-WmiObject -Class Win32_OperatingSystem -ErrorAction SilentlyContinue).Caption
+    }
     if (-not $OSCaption) { $OSCaption = "Windows Operating System" }
 
     Write-Host "==========================================================================" -ForegroundColor Cyan

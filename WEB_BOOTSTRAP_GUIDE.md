@@ -1,6 +1,6 @@
 # 🌐 OmviHub IT Toolkit - Web Bootstrapper & AWS Lightsail Deployment Guide
 
-This guide explains how to deploy your 15-module Windows IT Toolkit to GitHub and AWS Lightsail (Nginx) so any administrator can launch it globally using the clean single Massgrave-style one-liner:
+This guide explains how to deploy your 17-module Windows IT Toolkit to GitHub and AWS Lightsail (Nginx) so any administrator can launch it globally using the clean single Massgrave-style one-liner:
 
 ```powershell
 irm https://toolkit.omvihub.in | iex
@@ -23,7 +23,7 @@ irm https://toolkit.omvihub.in | iex
 
 ## 🐙 Step 1: Repository Structure on GitHub
 
-Ensure your public GitHub repository (`https://github.com/IAmHeroForFun/WindowsAdminScript`) contains the complete 15-tool hierarchy:
+Ensure your public GitHub repository (`https://github.com/IAmHeroForFun/WindowsAdminScript`) contains the complete 17-tool hierarchy:
 
 ```text
 WindowsAdminScript/

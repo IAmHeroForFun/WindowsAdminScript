@@ -19,6 +19,7 @@ Every script, sub-module, and infrastructure component in the toolkit has a dedi
 - [02. Network Subnet IP & Active Host Discovery (Ping Sweep)](02_NETWORK_SUBNET_DISCOVERY.md) - Multi-threaded subnet discovery, ARP table resolution, and live host tracking (`scan_network.ps1`).
 - [03. Agentless Remote Network PC Inventory (WMI / CIM)](03_REMOTE_WMI_INVENTORY.md) - Domain & Workgroup agentless remote hardware/software discovery (`remote_inventory.ps1`).
 - [04. Network Security, Open Port Exposure & Socket Auditor](04_NETWORK_SECURITY_AUDITOR.md) - 6-Phase network exposure analysis, DNS benchmarks, listening sockets, and latency audits (`audit_network.ps1`).
+- [18. Shared Folder & NTFS Permissions Auditor](18_SHARED_FOLDER_PERMISSIONS_AUDITOR.md) - Dual-layer SMB share permissions and NTFS filesystem ACL audit (`audit_folder_permissions.ps1`).
 
 ---
 
@@ -48,10 +49,10 @@ Every script, sub-module, and infrastructure component in the toolkit has a dedi
 
 ## ⚡ Universal Web One-Liner
 
-To launch the complete Master IT Toolkit console containing all 15 administration and repair suites, run:
+To launch the complete Master IT Toolkit console containing all 17 administration and repair suites, run:
 
 ```powershell
 irm https://toolkit.omvihub.in | iex
 ```
 
-Once launched, you can immediately select any of the 15 tools directly from the interactive menu.
+Once launched, you can immediately select any of the 17 tools directly from the interactive menu.
